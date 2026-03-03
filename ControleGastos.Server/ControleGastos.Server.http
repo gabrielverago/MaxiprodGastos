@@ -1,0 +1,43 @@
+@ControleGastos.Server_HostAddress = https://localhost:7084
+
+GET {{ControleGastos.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{ControleGastos.Server_HostAddress}}/api/pessoas
+Content-Type: application/json
+
+{
+  "Nome": "Gabriel",
+  "Idade": 20
+}
+
+###
+
+GET {{ControleGastos.Server_HostAddress}}/api/pessoas
+
+###
+
+GET {{ControleGastos.Server_HostAddress}}/api/categorias
+
+###
+
+POST {{ControleGastos.Server_HostAddress}}/api/categorias
+Content-Type: application/json
+
+{
+  "Descricao": "gfasdfasdf",
+  "Finalidade": "ambas"
+}
+
+###
+
+@id=1
+DELETE {{ControleGastos.Server_HostAddress}}/api/categorias/{{id}}
+
+###
+
+GET {{ControleGastos.Server_HostAddress}}/api/pessoas/saldoTotal
+
+###
